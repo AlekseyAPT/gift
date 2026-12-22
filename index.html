@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Алёне — с Новым 2027 годом!</title>
+<meta name="claude:search" content="Новогодняя интерактивная открытка для Алёны: фотографии, пожелания, снег и салют.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:#05071a}
+body{min-height:100%;overflow-x:hidden;color:#fff;font-family:Nunito,system-ui,sans-serif}
+#sky{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 75%,#1d2a6b 0%,#0b1138 45%,#05071a 100%)}
+h1,h2{font-family:Lobster,cursive;font-weight:400}
+button{font:800 16px Nunito,system-ui,sans-serif;border:0;border-radius:40px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<canvas id="c"></canvas>
+
+<style>
+#c{position:fixed;inset:0;width:100%;height:100%;touch-action:pan-y}
+#hero{position:relative;height:100vh;height:100svh;pointer-events:none}
+#top{position:absolute;left:0;right:0;top:calc(14px + env(safe-area-inset-top));text-align:center;pointer-events:none;padding:0 12px}
+#top h1{font-size:clamp(30px,9vw,60px);line-height:1.15;background:linear-gradient(100deg,#ffd36b,#fff6d8,#ff8a8a,#ffd36b);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite;padding-bottom:4px;filter:drop-shadow(0 0 14px rgba(255,190,80,.45))}
+#top p{font-size:14px;opacity:.85;margin-top:2px}
+#count{font-weight:800;color:#ffd36b}
+@keyframes shine{to{background-position:-250% 0}}
+</style>
+<section id="hero">
+<div id="top">
+  <h1>Алёна,<br>с Новым 2027 годом!</h1>
+  <p id="count"></p>
+  <p>Прокручивай страницу и открывай маленькие пожелания ✨</p>
+</div>
+
+<style>
+#down{position:absolute;left:0;right:0;bottom:calc(72px + env(safe-area-inset-bottom));text-align:center;font-weight:800;font-size:14px;animation:bob 1.6s ease-in-out infinite;text-shadow:0 1px 6px #000}
+#bar{pointer-events:auto;position:absolute;left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;gap:8px;justify-content:center;padding:0 10px}
+#bar button{padding:12px 16px;color:#fff;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#bar button.main{background:linear-gradient(135deg,#ff4d6d,#c9184a);box-shadow:0 0 22px rgba(255,77,109,.55)}
+</style>
+<div id="bar">
+  <button id="music">🎵 Last Christmas</button>
+</div>
+<div id="down">Листай вниз ↓</div>
+</section>
+
+<style>
+#year{position:relative;padding:40px 18px calc(40px + env(safe-area-inset-bottom));max-width:440px;margin:0 auto;perspective:1000px}
+#year>h2{text-align:center;font-size:34px;color:#ffd36b;margin-bottom:28px}
+.month{margin-bottom:38px;border-radius:24px;overflow:hidden;background:#fffaf0;color:#4a1630;padding:10px 10px 0;box-shadow:0 18px 45px rgba(0,0,0,.55),0 0 30px rgba(255,200,120,.22);transition:opacity .8s,transform .8s cubic-bezier(.2,1,.3,1)}
+.month.wait{opacity:0;transform:translateY(70px) rotateX(22deg) scale(.92)}
+.month img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.txt{text-align:center;padding:14px 8px 20px}
+.txt small{font-weight:800;text-transform:uppercase;letter-spacing:2px;color:#8a6a2a}
+.txt h3{font:400 30px Lobster,cursive;color:#c9184a;margin:4px 0 6px}
+.txt p{line-height:1.5}
+#finale{text-align:center;padding:24px 8px 55px}
+#finale p{font:400 27px Lobster,cursive;color:#ffe7a8;margin-bottom:18px;text-shadow:0 0 18px #ffb347}
+#wishButton{padding:16px 24px;color:#fff;background:linear-gradient(135deg,#ffd36b,#ff4d6d 55%,#a41355);border:1px solid rgba(255,255,255,.55);box-shadow:0 0 22px rgba(255,105,145,.5),inset 0 1px 5px rgba(255,255,255,.35);letter-spacing:.3px;animation:glow 2s ease-in-out infinite alternate}
+@keyframes glow{to{box-shadow:0 0 34px rgba(255,211,107,.8),inset 0 1px 8px rgba(255,255,255,.5);transform:translateY(-2px)}}
+</style>
+<main id="year">
+<h2>Твой 2027 год 🐾</h2>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-01.jpg" width="810" height="1080" loading="lazy" alt="Кошка: январь"><div class="txt"><small>Январь 2027</small><h3>Отоспаться после праздников</h3><p>Пусть год начнётся спокойно: с выходными, уютом и без будильника.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-02.jpg" width="810" height="1080" loading="lazy" alt="Кошка: февраль"><div class="txt"><small>Февраль 2027</small><h3>Тепла</h3><p>Пусть даже в самый морозный день тебе будет тепло и есть с кем свернуться под пледом.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-03.jpg" width="810" height="1080" loading="lazy" alt="Кошка: март"><div class="txt"><small>Март 2027</small><h3>Уверенности</h3><p>Займи лучшее кресло в этой жизни. Ты его точно заслужила!</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-04.jpg" width="810" height="1080" loading="lazy" alt="Кошка: апрель"><div class="txt"><small>Апрель 2027</small><h3>Лёгкости</h3><p>Пусть дела делаются сами, а ты успеваешь и отдохнуть.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-05.jpg" width="810" height="1080" loading="lazy" alt="Кошка: май"><div class="txt"><small>Май 2027</small><h3>Вдохновения</h3><p>Пусть появятся новые идеи и желание сразу за них взяться.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-06.jpg" width="810" height="1080" loading="lazy" alt="Кошка: июнь"><div class="txt"><small>Июнь 2027</small><h3>Свободы</h3><p>Пусть лето начнётся так, чтобы можно было растянуться и ни о чём не переживать.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-07.jpg" width="810" height="1080" loading="lazy" alt="Кошка: июль"><div class="txt"><small>Июль 2027</small><h3>Отдыха</h3><p>Солнца, отпуска и самого сладкого сна.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-08.jpg" width="810" height="1080" loading="lazy" alt="Кошка: август"><div class="txt"><small>Август 2027</small><h3>Своего места</h3><p>Пусть везде, где ты окажешься, тебе будет удобно, даже если это раковина.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-09.jpg" width="810" height="1080" loading="lazy" alt="Кошка: сентябрь"><div class="txt"><small>Сентябрь 2027</small><h3>Успехов</h3><p>Пусть работа радует, силы не кончаются, а мечты сбываются легко.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-10.jpg" width="810" height="1080" loading="lazy" alt="Кошка: октябрь"><div class="txt"><small>Октябрь 2027</small><h3>Уюта</h3><p>Вкусных пирогов и вечеров, когда никуда не надо спешить.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-11.jpg" width="810" height="1080" loading="lazy" alt="Кошка: ноябрь"><div class="txt"><small>Ноябрь 2027</small><h3>Спокойствия</h3><p>Пусть серые дни проходят мягко, а на душе будет светло.</p></div></article>
+<article class="month"><img loading="lazy" decoding="async" src="assets/images/month-12.jpg" width="810" height="1080" loading="lazy" alt="Кошка: декабрь"><div class="txt"><small>Декабрь 2027</small><h3>Чудес</h3><p>Оглянись на год и улыбнись: впереди ещё больше хорошего.</p></div></article>
+<div id="finale">
+  <p>Это ещё не всё… ✨</p>
+  <button id="wishButton">✨ Открыть моё пожелание ✨</button>
+</div>
+</main>
+
+<style>
+.veil{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:22px;background:rgba(4,6,22,.72);transition:opacity .5s,visibility .5s;z-index:5}
+.veil.off{opacity:0;visibility:hidden}
+.card{width:100%;max-width:380px;max-height:100%;overflow:auto;text-align:center;border-radius:24px;padding:28px 22px;background:linear-gradient(160deg,#fffaf0,#ffe9ec);color:#4a1630;box-shadow:0 20px 60px rgba(0,0,0,.5),0 0 40px rgba(255,200,120,.3);transform:perspective(900px) rotateX(0);transition:transform .7s cubic-bezier(.2,1.3,.4,1)}
+.off .card{transform:perspective(900px) rotateX(80deg) scale(.7)}
+.card h2{font-size:30px;color:#c9184a;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.55;margin-bottom:12px}
+.card button{padding:13px 28px;color:#fff;background:linear-gradient(135deg,#ff4d6d,#c9184a);margin-top:4px}
+.env{font-size:74px;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-6deg)}}
+</style>
+<div class="veil off" id="msg">
+  <div class="card">
+    <h2 id="mt"></h2>
+    <div id="mb"></div>
+    <button id="close">Закрыть</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const rnd=(a,b)=>a+Math.random()*(b-a);
+
+// окна
+function show(title,paras){
+  $('mt').textContent=title;
+  $('mb').replaceChildren(...paras.map(t=>Object.assign(document.createElement('p'),{textContent:t})));
+  $('msg').classList.remove('off');
+}
+const LETTER=['Дорогая Алёна!',[
+ 'Поздравляю тебя с Новым 2027 годом!',
+ 'Пусть он принесёт много радости, тёплых встреч и приятных сюрпризов. Пусть всё задуманное получается, а поводов улыбаться будет каждый день всё больше.',
+ 'Желаю тебе здоровья, душевного тепла и как можно больше счастливых моментов. Пусть рядом будут искренние люди, а каждый день приносит что-то хорошее. ❤️']];
+const WISHES=[
+ ['Счастья',['Пусть в 2027 году у тебя будет много дней, которые хочется запомнить.']],
+ ['Удачи',['Пусть везёт и в больших делах, и в мелочах!']],
+ ['Мечты',['Пусть самое заветное желание наконец сбудется ✨']],
+ ['Тепла',['Пусть рядом всегда будут те, с кем уютно и спокойно.']]];
+$('wishButton').onclick=()=>{salute(8);setTimeout(()=>show(...LETTER),850)};
+$('close').onclick=()=>$('msg').classList.add('off');
+
+// отсчёт
+function tick(){
+  const d=new Date(2027,0,1)-new Date();
+  if(d<=0){$('count').textContent='🎉 2027 год уже наступил! 🎉';return}
+  const s=Math.floor(d/1000);
+  $('count').textContent=`До праздника: ${Math.floor(s/86400)} д ${Math.floor(s/3600)%24} ч ${Math.floor(s/60)%60} м ${s%60} с`;
+}
+tick();setInterval(tick,1000);
+
+// Музыка загружается из отдельного MP3-файла.
+const musicAudio = new Audio('assets/music/last-christmas.mp3');
+musicAudio.loop = true;
+musicAudio.preload = 'metadata';
+let playing = false;
+let musicStarted = false;
+let musicStarting = false;
+const musicButton = $('music');
+
+function updateMusicButton() {
+  musicButton.textContent = playing ? '🔇 Выключить музыку' : '🎵 Включить музыку';
+}
+
+async function startMusic() {
+  if (playing) return true;
+  if (musicStarting) return false;
+  musicStarting = true;
+  try {
+    // При preload="metadata" явно запускаем загрузку, чтобы ожидание
+    // loadedmetadata не зависало на некоторых мобильных браузерах.
+    if (musicAudio.readyState < 1) {
+      await new Promise((resolve, reject) => {
+        const onReady = () => { cleanup(); resolve(); };
+        const onError = () => { cleanup(); reject(new Error('Не удалось загрузить MP3')); };
+        const cleanup = () => {
+          musicAudio.removeEventListener('loadedmetadata', onReady);
+          musicAudio.removeEventListener('error', onError);
+        };
+        musicAudio.addEventListener('loadedmetadata', onReady, { once: true });
+        musicAudio.addEventListener('error', onError, { once: true });
+        musicAudio.load();
+      });
+    }
+    if (!musicStarted) {
+      musicAudio.currentTime = Math.min(16, Math.max(0, musicAudio.duration - 1));
+      musicStarted = true;
+    }
+    await musicAudio.play();
+    playing = true;
+    updateMusicButton();
+    return true;
+  } catch (e) {
+    console.warn('Не удалось запустить музыку:', e);
+    updateMusicButton();
+    return false;
+  } finally {
+    musicStarting = false;
+  }
+}
+
+// Автозапуск может быть запрещён браузером — тогда музыка включится
+// после первого нажатия на страницу или на кнопку.
+function startAfterFirstGesture(event) {
+  if (event.target === musicButton || playing) return;
+  startMusic();
+  document.removeEventListener('pointerdown', startAfterFirstGesture, true);
+  document.removeEventListener('keydown', startAfterFirstGesture, true);
+}
+document.addEventListener('pointerdown', startAfterFirstGesture, true);
+document.addEventListener('keydown', startAfterFirstGesture, true);
+
+musicButton.onclick = async () => {
+  if (playing) {
+    musicAudio.pause();
+    playing = false;
+    updateMusicButton();
+  } else {
+    await startMusic();
+  }
+};
+
+musicAudio.addEventListener('pause', () => {
+  if (!musicAudio.ended && playing) {
+    playing = false;
+    updateMusicButton();
+  }
+});
+musicAudio.addEventListener('ended', () => {
+  playing = false;
+  updateMusicButton();
+});
+
+// появление месяцев и затемнение ёлки при прокрутке
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('wait');io.unobserve(e.target)}}),{threshold:.08});
+  document.querySelectorAll('.month').forEach(c=>{c.classList.add('wait');io.observe(c)});
+}
+addEventListener('scroll',()=>{$('c').style.opacity=Math.max(.25,1-scrollY/innerHeight*.9)},{passive:true});
+
+// 3D
+let salute=()=>{};
+try{init()}catch(e){console.error(e)}
+
+function init(){
+const renderer=new THREE.WebGLRenderer({canvas:$('c'),alpha:true,antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,200);
+scene.add(new THREE.AmbientLight(0x8890cc,.75));
+const sun=new THREE.DirectionalLight(0xffe0b0,.8);sun.position.set(4,8,6);scene.add(sun);
+const warm=new THREE.PointLight(0xffa640,1.3,14);warm.position.set(0,1,3);scene.add(warm);
+
+function dot(){
+  const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');
+  const g=x.createRadialGradient(32,32,0,32,32,32);
+  g.addColorStop(0,'#fff');g.addColorStop(.35,'rgba(255,255,255,.8)');g.addColorStop(1,'rgba(255,255,255,0)');
+  x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c);
+}
+const tex=dot();
+function points(pos,col,size){
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+  if(col)g.setAttribute('color',new THREE.Float32BufferAttribute(col,3));
+  return new THREE.Points(g,new THREE.PointsMaterial({size,map:tex,vertexColors:!!col,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));
+}
+const world=new THREE.Group();scene.add(world);
+const mat=(c,e=0)=>new THREE.MeshStandardMaterial({color:c,roughness:.4,metalness:.25,emissive:c,emissiveIntensity:e});
+const mesh=(g,m,x,y,z,p=world)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);p.add(o);return o};
+
+// ёлка
+[[2.1,2,-.9],[1.7,1.8,.15],[1.25,1.6,1.15],[.8,1.3,2.05]].forEach(([r,h,y])=>mesh(new THREE.ConeGeometry(r,h,28),mat(0x0f6b45,.12),0,y,0));
+mesh(new THREE.CylinderGeometry(.3,.35,.7,14),mat(0x6b3d1e),0,-2.2,0);
+const rad=y=>2.15*(2.7-y)/4.6;
+// гирлянда
+const gp=[],gc=[],pal=[[1,.8,.3],[1,.3,.4],[.4,.8,1],[1,1,.85]];
+for(let i=0;i<320;i++){
+  const t=i/320,y=-1.8+t*4.3,a=t*Math.PI*13,r=rad(y)+.08;
+  gp.push(Math.cos(a)*r,y,Math.sin(a)*r);gc.push(...pal[i%4]);
+}
+const lights=points(gp,gc,.2);world.add(lights);
+// шары
+const ball=new THREE.SphereGeometry(.13,16,12),bc=[0xff3b5c,0xffc93c,0x4cc9f0,0xc77dff];
+for(let i=0;i<34;i++){
+  const y=-1.6+(i/34)*3.6,a=i*2.4,r=rad(y)+.05;
+  mesh(ball,mat(bc[i%4],.3),Math.cos(a)*r,y,Math.sin(a)*r);
+}
+// звезда
+const sh=new THREE.Shape();
+for(let i=0;i<10;i++){const a=i*Math.PI/5+Math.PI/2,r=i%2?.2:.48;sh[i?'lineTo':'moveTo'](Math.cos(a)*r,Math.sin(a)*r)}
+const star=mesh(new THREE.ExtrudeGeometry(sh,{depth:.14,bevelEnabled:false}).center(),mat(0xffd23f,.85),0,3.05,0);
+const halo=points([0,3.05,0],null,2);halo.material.color.set(0xffb830);halo.material.opacity=.6;world.add(halo);
+// сугроб
+mesh(new THREE.CylinderGeometry(3.1,3.4,.3,48),mat(0xdbe7ff,.2),0,-2.7,0);
+
+// снег и звёзды
+const sp=[];for(let i=0;i<700;i++)sp.push(rnd(-10,10),rnd(-6,9),rnd(-8,6));
+const snow=points(sp,null,.11);scene.add(snow);
+const st=[];for(let i=0;i<300;i++)st.push(rnd(-40,40),rnd(-20,35),-30);
+scene.add(points(st,null,.25));
+
+// салют
+const bursts=[];
+function burst(x,y){
+  const n=90,p=[],v=[];
+  for(let i=0;i<n;i++){
+    p.push(x,y,0);const a=rnd(0,6.283),b=Math.acos(rnd(-1,1)),s=rnd(1.5,3);
+    v.push(Math.sin(b)*Math.cos(a)*s,Math.cos(b)*s,Math.sin(b)*Math.sin(a)*s);
+  }
+  const o=points(p,null,.24);o.material.color.setHSL(Math.random(),1,.65);
+  scene.add(o);bursts.push({o,v,life:1.6});
+}
+salute=k=>{for(let i=0;i<k;i++)setTimeout(()=>burst(rnd(-2.2,2.2),rnd(1,4)),i*280)};
+
+// размер под экран
+function resize(){
+  const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);cam.aspect=w/h;
+  const half=Math.tan(cam.fov*Math.PI/360);
+  const d=Math.max(5.3/(half*.9),3.1/(half*cam.aspect));
+  cam.position.set(0,1,d);cam.lookAt(0,.4,0);cam.updateProjectionMatrix();
+}
+addEventListener('resize',resize);resize();
+
+// касания
+let down=false,px=0,moved=0,spin=.004;
+const ray=new THREE.Raycaster(),m=new THREE.Vector2(),cv=$('c');
+cv.addEventListener('pointerdown',e=>{down=true;px=e.clientX;moved=0;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-px;px=e.clientX;moved+=Math.abs(dx);spin=dx*.006;world.rotation.y+=spin});
+cv.addEventListener('pointercancel',()=>down=false);
+cv.addEventListener('pointerup',e=>{
+  down=false;if(moved>8)return;
+  m.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(m,cam);
+  const p=ray.ray.origin.clone().addScaledVector(ray.ray.direction,-ray.ray.origin.z/ray.ray.direction.z);
+  burst(p.x,p.y);
+});
+
+const clock=new THREE.Clock();let auto=0;
+(function frame(){
+  requestAnimationFrame(frame);
+  const dt=Math.min(clock.getDelta(),.05),t=clock.elapsedTime,k=dt*60;
+  if(!down){spin+=(.004-spin)*.04*k;world.rotation.y+=spin*k}
+  lights.material.size=.2+Math.sin(t*5)*.05;
+  star.rotation.y=t*1.5;halo.material.size=2+Math.sin(t*3)*.4;
+    const a=snow.geometry.attributes.position;
+  for(let i=0;i<a.count;i++){
+    let y=a.getY(i)-dt*(.6+(i%5)*.15);if(y<-6)y=9;
+    a.setY(i,y);a.setX(i,a.getX(i)+Math.sin(t+i)*.002*k);
+  }
+  a.needsUpdate=true;
+  for(let j=bursts.length-1;j>=0;j--){
+    const b=bursts[j],q=b.o.geometry.attributes.position;b.life-=dt;
+    for(let i=0;i<q.count;i++){b.v[i*3+1]-=1.6*dt;q.setXYZ(i,q.getX(i)+b.v[i*3]*dt,q.getY(i)+b.v[i*3+1]*dt,q.getZ(i)+b.v[i*3+2]*dt)}
+    q.needsUpdate=true;b.o.material.opacity=Math.max(0,Math.min(1,b.life));
+    if(b.life<=0){scene.remove(b.o);b.o.geometry.dispose();b.o.material.dispose();bursts.splice(j,1)}
+  }
+  renderer.render(scene,cam);
+})();
+}
+</script>
+</body>
+</html>
